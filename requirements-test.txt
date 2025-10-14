@@ -1,0 +1,15 @@
+# Testing dependencies
+pytest>=7.0.0
+pytest-cov>=4.0.0
+pytest-mock>=3.10.0
+
+# Core dependencies needed for CPU tests
+torch>=2.0.0
+numpy>=1.21.0
+scikit-learn>=1.2.0
+transformers>=4.20.0
+datasets>=2.0.0
+
+# Optional dependencies that tests might need
+pandas>=1.5.0
+tqdm>=4.64.0

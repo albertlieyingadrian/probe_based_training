@@ -1,0 +1,15 @@
+datasets
+detoxify
+scikit-learn
+peft
+wandb
+python-dotenv
+tabulate
+seaborn
+openai
+trl>=0.15.2
+transformers>=4.40.0
+accelerate>=0.25.0
+numpy>=1.24.4
+tqdm>=4.66.5
+matplotlib>=3.0.0 
